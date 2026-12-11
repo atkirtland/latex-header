@@ -8,6 +8,10 @@
 	%   \usepackage{physics}
 \fi
 
+% 2026-10-23
+% \require{algorithm}
+% \require{algpseudocode}
+
 \renewcommand{\phi}{\varphi}
 \renewcommand{\epsilon}{\varepsilon}
 
@@ -40,15 +44,20 @@
 \DeclareMathOperator*{\argmax}{arg\,max}
 
 % Grouping Operators
+% note that we defined bracks not brace/braces because brace is already used by amsmath
 \newcommand{\floor}[1]{\left\lfloor#1\right\rfloor}
 \newcommand{\ceil}[1]{\left\lceil#1\right\rceil}
 \newcommand{\parens}[1]{\left(#1\right)}
-% note that we defined bracks not brace/braces because brace is already used by amsmath
 \newcommand{\bracks}[1]{\left\{#1\right\}}
 \newcommand{\sqbracks}[1]{\left[#1\right]}
 \newcommand{\clop}[1]{\left[#1\right)}
 \newcommand{\opcl}[1]{\left(#1\right]}
 \newcommand{\angles}[1]{\langle#1\rangle}
+\newcommand{\denote}[1]{[\![ #1 ]\!]}
+
+\newcommand{\llbracket}{[\![}
+\newcommand{\rrbracket}{]\!]}
+
 
 \newcommand{\p}[1]{\left(#1\right)}
 % \newcommand{\b}[1]{\left\{#1\right\}}
